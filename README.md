@@ -2,7 +2,7 @@
 # 👋 Hi, I'm Johannes
 🔎 **SOC Analyst L1 → Future Red Teamer** 
 💻 Passionate about Threat Detection, Web App Security, Networking, and Cloud (AWS)
-📚 Starting on the blue team to master detection — before moving into offensive security
+📚 Starting on the blue team to master detection, before moving into offensive security
 ---
 ## 🚀 About Me
 - 🛡️ Currently building a foundation in **SOC operations** — log analysis, SIEM, incident triage, MITRE ATT&CK
@@ -15,7 +15,7 @@
 - 🤝 Open to collaborations on security labs, CTFs, and detection/pentest projects
 ---
 ## 🛠️ Tech Stack & Tools
-- **Security:** Burp Suite · Nmap · Nessus · Kali Linux · Wireshark · Splunk 
+- **Security:** Burp Suite · Nmap · Nessus · Kali Linux · Wireshark · Splunk · Jira
 - **OS:** Kali Linux · Ubuntu · Windows
 - **Cloud:** AWS 
 - **Scripting:** Python
